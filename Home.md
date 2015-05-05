@@ -1,3 +1,4 @@
 This wiki is for Rob's use to save pertinent links, notes etc, for ongoing general coding tasks and Learning.
 
 * [Node.js notes](node_js_notes)
+* [Article on code cleanup gems](https://www.infinum.co/the-capsized-eight/articles/top-8-tools-for-ruby-on-rails-code-optimization-and-cleanup)
