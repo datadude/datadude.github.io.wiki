@@ -5,3 +5,4 @@ This wiki is for Rob's use to save pertinent links, notes etc, for ongoing gener
 * [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide)
 * [Great Article on Ruby's Ennnumerable methods](http://www.eriktrautman.com/posts/ruby-explained-map-select-and-other-enumerable-methods)
 * [API notes](api_notes)
+* [exercism.io (code review)](http://exercism.io/)
