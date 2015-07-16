@@ -6,4 +6,4 @@ This wiki is for Rob's use to save pertinent links, notes etc, for ongoing gener
 * [Great Article on Ruby's Ennnumerable methods](http://www.eriktrautman.com/posts/ruby-explained-map-select-and-other-enumerable-methods)
 * [API notes](api_notes)
 * [exercism.io (code review)](http://exercism.io/)
-* [AWS Docs links](aws_docs)
+* [AWS Docs links](AWS-Docs-Links)
