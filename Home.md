@@ -7,3 +7,4 @@ This wiki is for Rob's use to save pertinent links, notes etc, for ongoing gener
 * [API notes](api_notes)
 * [exercism.io (code review)](http://exercism.io/)
 * [AWS Docs links](AWS-Docs-Links)
+* [SQL Server 2012 Cert resources](sql_server)
